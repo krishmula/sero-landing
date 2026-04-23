@@ -1,18 +1,17 @@
-import { Space_Grotesk } from "next/font/google";
-import { GeistMono } from "geist/font/mono";
+import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 
-const spaceGrotesk = Space_Grotesk({
+const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  variable: "--font-display",
+  variable: "--font-jakarta",
   display: "swap",
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "500", "600", "700", "800"],
 });
 
 export const metadata = {
   title: "Sero — Split the Bill, Not the Friendship",
   description:
-    "Snap a photo of the receipt. Everyone claims their items. Sero handles the math. The modern way to split bills among roommates and friends.",
+    "Snap a photo of the receipt. Everyone claims their items. Sero handles the math. The modern, friendly way to split bills.",
   openGraph: {
     title: "Sero — Split the Bill, Not the Friendship",
     description:
@@ -23,7 +22,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${spaceGrotesk.variable} ${GeistMono.variable}`}>
+    <html lang="en" className={`${jakarta.variable}`}>
       <body>{children}</body>
     </html>
   );
