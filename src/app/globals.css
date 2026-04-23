@@ -374,51 +374,142 @@ h1, h2, h3, h4 {
 .p-item.open .p-item-tag { background: white; color: var(--accent-primary); box-shadow: var(--shadow-sm); }
 
 /* ═══════════════════════════════════════════
-   HOW IT WORKS
+   HOW IT WORKS (Card-less Editorial Flow)
    ═══════════════════════════════════════════ */
-.steps-section {
-  padding: 100px 0;
+.process-section {
+  padding: 120px 0;
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.process-header {
   text-align: center;
+  margin-bottom: 100px;
 }
 
-.steps-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-  margin-top: 56px;
+.process-header h2 {
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 800;
+  letter-spacing: -1px;
 }
 
-.step-card {
-  background: white;
-  padding: 40px 32px;
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-sm);
-  text-align: left;
-  transition: transform 0.3s ease;
+.process-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  position: relative;
 }
 
-.step-card:hover {
-  transform: translateY(-8px);
-  box-shadow: var(--shadow-md);
+/* The dotted connector line */
+.process-timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 4px;
+  border-left: 4px dotted rgba(255, 107, 107, 0.3);
+  transform: translateX(-50%);
+  z-index: -1;
 }
 
-.step-icon {
-  width: 56px;
-  height: 56px;
-  background: var(--accent-success-subtle);
-  color: var(--accent-success);
-  border-radius: var(--radius-md);
+.process-step {
   display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: 24px;
-  margin-bottom: 24px;
+  justify-content: space-between;
+  width: 100%;
+  position: relative;
 }
 
-.step-title {
-  font-size: 20px;
+.process-step:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.process-content {
+  width: 45%;
+  position: relative;
+}
+
+.process-step:nth-child(odd) .process-content {
+  text-align: right;
+  padding-right: 40px;
+}
+
+.process-step:nth-child(even) .process-content {
+  text-align: left;
+  padding-left: 40px;
+}
+
+/* Massive overlapping numbers */
+.process-number {
+  position: absolute;
+  font-size: 160px;
+  font-weight: 800;
+  color: var(--accent-success-subtle);
+  line-height: 0.8;
+  top: -40px;
+  z-index: -1;
+  user-select: none;
+}
+
+.process-step:nth-child(odd) .process-number { right: 10px; }
+.process-step:nth-child(even) .process-number { left: 10px; }
+
+/* In a coral hue for the second step to mix it up */
+.process-step:nth-child(even) .process-number {
+  color: rgba(255, 107, 107, 0.1);
+}
+
+.process-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+  display: inline-block;
+  background: white;
+  padding: 16px;
+  border-radius: 50%;
+  box-shadow: var(--shadow-sm);
+  border: 2px solid var(--accent-success-subtle);
+  position: relative;
+  z-index: 2;
+}
+
+.process-step:nth-child(even) .process-icon {
+  border-color: rgba(255, 107, 107, 0.2);
+}
+
+.process-title {
+  font-size: 28px;
   font-weight: 800;
   margin-bottom: 12px;
+  color: var(--text-dark);
+}
+
+.process-desc {
+  font-size: 16px;
+  color: var(--text-body);
+  line-height: 1.6;
+}
+
+/* Center node on the dotted line */
+.process-node {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 20px;
+  height: 20px;
+  background: white;
+  border: 4px solid var(--accent-primary);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.process-step:nth-child(odd) .process-node { border-color: var(--accent-success); }
+
+/* Empty side for balance */
+.process-spacer {
+  width: 45%;
 }
 
 /* ═══════════════════════════════════════════

@@ -91,33 +91,53 @@ export default function Home() {
           </div>
         </section>
 
-        {/* ── How It Works ── */}
-        <section id="how" className="steps-section container">
-          <h2>Three simple steps!</h2>
-          <div className="steps-grid">
-            <div className="step-card">
-              <div className="step-icon">📸</div>
-              <h3 className="step-title">1. Snap it</h3>
-              <p>
-                Take a quick photo of any receipt. Our smart AI instantly extracts
-                all the items, prices, and tax!
-              </p>
+        {/* ── How It Works (Card-less Timeline) ── */}
+        <section id="how" className="process-section container">
+          <div className="process-header">
+            <h2>Three simple steps!</h2>
+          </div>
+
+          <div className="process-timeline">
+            <div className="process-step">
+              <div className="process-content">
+                <span className="process-number">01</span>
+                <div className="process-icon">📸</div>
+                <h3 className="process-title">Snap it</h3>
+                <p className="process-desc">
+                  Take a quick photo of any receipt. Our smart AI instantly
+                  extracts all the items, prices, and tax!
+                </p>
+              </div>
+              <div className="process-node"></div>
+              <div className="process-spacer"></div>
             </div>
-            <div className="step-card">
-              <div className="step-icon">👇</div>
-              <h3 className="step-title">2. Claim it</h3>
-              <p>
-                Share the link with your friends. Everyone just taps on the items
-                they ordered.
-              </p>
+
+            <div className="process-step">
+              <div className="process-content">
+                <span className="process-number">02</span>
+                <div className="process-icon">👇</div>
+                <h3 className="process-title">Claim it</h3>
+                <p className="process-desc">
+                  Share the link with your friends. Everyone just taps on the
+                  items they ordered right on their phones.
+                </p>
+              </div>
+              <div className="process-node"></div>
+              <div className="process-spacer"></div>
             </div>
-            <div className="step-card">
-              <div className="step-icon">✨</div>
-              <h3 className="step-title">3. Settle up</h3>
-              <p>
-                Sero automatically does the math (including tip and tax splits!)
-                so everyone knows exactly what they owe.
-              </p>
+
+            <div className="process-step">
+              <div className="process-content">
+                <span className="process-number">03</span>
+                <div className="process-icon">✨</div>
+                <h3 className="process-title">Settle up</h3>
+                <p className="process-desc">
+                  Sero automatically does the math (including tip and tax splits!)
+                  so everyone knows exactly what they owe.
+                </p>
+              </div>
+              <div className="process-node"></div>
+              <div className="process-spacer"></div>
             </div>
           </div>
         </section>
