@@ -35,10 +35,9 @@ export default function InteractiveDemo() {
     <section id="demo" className="demo-section">
       <div className="container demo-layout">
         <div className="demo-info">
-          <h2>Give it a try! 👇</h2>
+          <h2>Experience the magic.</h2>
           <p>
-            Click on items in the receipt to claim them as yours. Watch your
-            total update instantly!
+            This is exactly how it feels. Tap the items on the receipt to claim them as yours and watch the math happen instantly.
           </p>
           <div className="demo-stat">
             <div className="demo-stat-label">Your Total</div>
